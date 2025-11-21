@@ -1,0 +1,9 @@
+POST http://localhost:5000/api/auth/register
+Content-Type: application/json
+
+{
+  "name": "Alex",
+  "profileImageUrl": "",
+  "email": "alex@gmail.com",
+  "password": "test0123"
+}
